@@ -1,0 +1,35 @@
+# Python 3.13.x Compatible Dependencies
+# Core ML/NLP Libraries
+torch>=2.1.0
+transformers>=4.36.0
+scikit-learn>=1.3.2
+numpy>=1.24.0
+pandas>=2.1.0
+
+# Text Processing
+nltk>=3.8.1
+textblob>=0.17.1
+
+# Summarization & NLP
+rouge-score>=0.1.2
+bert-score>=0.3.13
+
+# Web Framework
+streamlit>=1.28.0
+
+# Data Processing
+scipy>=1.11.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+joblib>=1.3.2
+
+# Production & Deployment
+gunicorn>=21.2.0
+python-multipart>=0.0.6
+
+# Type Checking & Code Quality
+typing-extensions>=4.8.0
